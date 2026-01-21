@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.p1{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 80%;
+    height: 80%;
+
+}
+form{
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+label{
+    font-size: larger;
+}
+input , textarea{
+    width: 80%;
+    height: 10%;
+}
+ form button{
+    width: 20%;
+    background-color: rgb(255, 255, 255);
+    height: 50px;
+    border-radius: 10px;
+    border: 1px solid aqua ;
+ transition: background-color 1s ease;
+ font-size: large;
+
+}
+form button:hover{
+        background-color: aqua;
+
+}
+.show{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.info{
+width: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+.table {
+  width: 90%;
+  font-size: larger;
+  border-collapse: collapse;
+}
+
+thead tr,
+tbody tr {
+  border-bottom: 1px solid black; 
+}
+
+th,td {
+  padding: 6px 0;        
+  text-align: center;   
+  vertical-align: middle; 
+    border-left:1px solid black ;
+    border-right:1px solid black ;
+    border-top:1px solid black ;
+
+}
+.D{
+font-size: larger;
+background-color: rgb(255, 255, 255);
+border: 1px red solid;
+border-radius: 8px;
+ transition: background-color 1s ease;
+padding: .25rem;
+}
+.D:hover{
+    background-color: red;
+    color: aliceblue;
+}
+.U{
+font-size: larger;
+background-color: rgb(255, 255, 255);
+border: 1px aqua solid;
+border-radius: 8px;
+ transition: background-color 1s ease;
+padding: .25rem;
+}
+.U:hover{
+        background-color: aqua;
+    color: aliceblue;
+}
+.search{
+    
+    width: 80%;
+    margin-bottom: 1rem;
+}
+.search input{
+    width: 100%;
+    height: 3rem;
+    border-radius: 10px;
+    padding: .5rem;
+}
+.CSelect{
+    background-color: rgb(255, 255, 255);
+    height: 2rem;
+}
+
+
