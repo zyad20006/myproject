@@ -112,5 +112,7 @@ padding: .25rem;
     background-color: rgb(255, 255, 255);
     height: 2rem;
 }
+body{
 
-
+    background-color:rgb(210, 14, 14);
+}
